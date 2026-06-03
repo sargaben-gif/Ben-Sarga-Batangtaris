@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard Analitik Penjualan",
+  "description": "Dashboard analitik real-time untuk memantau performa penjualan berdasarkan data dari Google Sheets. Menampilkan metrik utama, grafik interaktif, dan kontrol sinkronisasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
